@@ -1,31 +1,16 @@
-If you wish to self host, here is everything you need to know. For clarification, when we refer to a 'server,' we are talking about the server in which you are **hosting** the bot on. When we say a 'guild,' we are referring to the Discord server that your bot is for.
+_This guide is based off of [Instructure's Canvas Production Start](https://github.com/instructure/canvas-lms/wiki/Production-Start)._
 
-# System Requirements
+These instructions will walk you through how to get a production-ready instance of our open source Discord bot for YouTuber's (AYB) running and serving your subscribers. If you just want to play around with AYB and get the simplest instance running possible, please feel free to skip some steps.
 
-Before starting, we recommend you have at least 3 GB of RAM on your server. You do not need a separate server for the bot.
+If you need help installing AYB or troubleshooting your installation, your best bet is to join the community Discord server and ask specific questions there. It's likely that somebody else has already tackled the same problem.
 
-We recommend you have 512 to 1024 megabytes of storage for the bot itself, modules, the database, and configuration files.
+For the sake of this guide, a server is the server in which the bot is hosted and a guild is the Discord server.
 
-You must also have [NodeJS](https://nodejs.org/), [npm](https://www.npmjs.com/), and a process manager (we use [PM2](https://www.npmjs.com/package/pm2)).
+# Prerequisites
 
-# Downloading
+We assume you are minimally familiar with server configuration and management - specifically, Node.JS and/or process manager setups. It also doesn't hurt to have a small working knowledge of Git, Discord.JS, and databases. We'll point out in this tutorial places where you may need to go learn about these components.
 
-To download, go to the folder in which you want to clone the repository to and run the following command:
+Secondly, this tutorial is targeting POSIX-based systems (like Mac OS X and Linux). This tutorial was written and tested using Ubuntu 18.04 LTS. If you have a different system, consider setting up a server or virtual machine running the latest Ubuntu LTS. We'll assume you've either done so or are familiar with these working parts enough to do translations yourself.
 
-`git clone git@github.com:ayoutubersbot/A-Youtuber-Bot.git`
+Finally, AYB doesn't eat a lot of RAM. 2 GB of RAM is plenty. For storage space, it depends largely on how many add-ons you wish to add and how many people are in your server. We recommend giving 1 GB of storage.
 
-Or if you prefer HTTPS:
-
-`git clone https://github.com/ayoutubersbot/A-Youtuber-Bot.git`
-
-Afterwards, go to the newly created folder:
-
-`cd A-Youtuber-Bot`
-
-# Downloading Dependencies
-
-To download the dependencies, run the following command:
-
-`npm i`
-
-# Basic Configuration
